@@ -6,10 +6,10 @@ body {
   display: grid;
   grid-template-rows: 100px repeat(9, 60px) 100px;
   grid-template-columns: 100px repeat(9, 60px) 100px;
-  width: 741px ;
-  height: auto ;
-  background: rgb(145, 204, 163);
-  border: 1px solid black;
+  width: fit-content;
+  height: fit-content;
+  background: rgb(105, 188, 129);
+  border: 2px solid black;
 }
 
 /* Corners */
@@ -19,7 +19,7 @@ body {
   align-items: center;
   font-weight: bold;
   background: #ddd;
-  border: 2px solid black;
+  border: 3px solid black;
   text-align: center;
   font-size: 16px;
   padding: 10px;
