@@ -1,0 +1,125 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.board {
+  display: grid;
+  grid-template-rows: 100px repeat(9, 60px) 100px;
+  grid-template-columns: 100px repeat(9, 60px) 100px;
+  width: 741px ;
+  height: auto ;
+  background: rgb(145, 204, 163);
+  border: 1px solid black;
+}
+
+/* Corners */
+.corner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  background: #ddd;
+  border: 2px solid black;
+  text-align: center;
+  font-size: 16px;
+  padding: 10px;
+  box-shadow: inset 0 0 5px #00000055;
+}
+
+/* Properties & others */
+.property, .railroad, .utility, .chance, .community, .tax {
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 12px;
+  padding: 2px;
+}
+
+/* Property colors */
+.brown { background: #8b4513; color: white; }
+.light-blue { background: #87ceeb; }
+.pink { background: #ff69b4; }
+.orange { background: #ffa500; }
+.red { background: #ff4d4d; }
+.yellow { background: #ffff66; }
+.green { background: #2ecc71; }
+.dark-blue { background: #00008b; color: white; }
+
+/* Hover pseudo-class */
+.property:hover,
+.railroad:hover,
+.utility:hover,
+.chance:hover,
+.community:hover,
+.tax:hover {
+  transform: scale(1.05);
+  background: #f1f1f1;
+  cursor: pointer;
+}
+
+/* Nth-child pseudo-class (for fun alternating border shading) */
+.property:nth-child(odd) {
+  box-shadow: inset 0 0 4px rgba(0,0,0,0.4);
+}
+
+/* Specific adjustments for long word */
+#mediterranean { font-size: 9px; }
+
+/* Style each corner */
+#go { background: #4caf50; color: white; }
+#jail { background: #f4a261; }
+#free-parking { background: #e9c46a; }
+#go-to-jail { background: #e63946; color: white; }
+
+/*  Positioning  */
+
+/* Bottom row */
+#go            { grid-row: 11; grid-column: 1; }
+#mediterranean { grid-row: 11; grid-column: 2; }
+#community1    { grid-row: 11; grid-column: 3; }
+#baltic        { grid-row: 11; grid-column: 4; }
+#income-tax    { grid-row: 11; grid-column: 5; }
+#reading-rr    { grid-row: 11; grid-column: 6; }
+#oriental      { grid-row: 11; grid-column: 7; }
+#chance1       { grid-row: 11; grid-column: 8; }
+#vermont       { grid-row: 11; grid-column: 9; }
+#connecticut   { grid-row: 11; grid-column: 10; }
+#jail          { grid-row: 11; grid-column: 11; }
+
+/* Left column */
+#st-charles    { grid-row: 10; grid-column: 11; }
+#electric      { grid-row: 9; grid-column: 11; }
+#states        { grid-row: 8; grid-column: 11; }
+#virginia      { grid-row: 7; grid-column: 11; }
+#penn-rr       { grid-row: 6; grid-column: 11; }
+#st-james      { grid-row: 5; grid-column: 11; }
+#community2    { grid-row: 4; grid-column: 11; }
+#tennessee     { grid-row: 3; grid-column: 11; }
+#new-york      { grid-row: 2; grid-column: 11; }
+#free-parking  { grid-row: 1; grid-column: 11; }
+
+/* Top row */
+#kentucky      { grid-row: 1; grid-column: 10; }
+#chance2       { grid-row: 1; grid-column: 9; }
+#indiana       { grid-row: 1; grid-column: 8; }
+#illinois      { grid-row: 1; grid-column: 7; }
+#bno-rr        { grid-row: 1; grid-column: 6; }
+#atlantic      { grid-row: 1; grid-column: 5; }
+#ventnor       { grid-row: 1; grid-column: 4; }
+#water         { grid-row: 1; grid-column: 3; }
+#marvin        { grid-row: 1; grid-column: 2; }
+#go-to-jail    { grid-row: 1; grid-column: 1; }
+
+/* Right column */
+#pacific       { grid-row: 2; grid-column: 1; }
+#north-carolina{ grid-row: 3; grid-column: 1; }
+#community3    { grid-row: 4; grid-column: 1; }
+#pennsylvania  { grid-row: 5; grid-column: 1; }
+#short-rr      { grid-row: 6; grid-column: 1; }
+#chance3       { grid-row: 7; grid-column: 1; }
+#park-place    { grid-row: 8; grid-column: 1; }
+#luxury-tax    { grid-row: 9; grid-column: 1; }
+#boardwalk     { grid-row: 10; grid-column: 1; }
+  
